@@ -3,3 +3,11 @@ autopep8
 Flask==3.0.3
 gunicorn==22.0.0
 Werkzeug==3.0.6
+newsapi-python
+python-dotenv
+schedule
+facebook-sdk
+google-generativeai
+newspaper4k
+lxml_html_clean
+beautifulsoup4
